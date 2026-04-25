@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'PT_Sans';
+    src: url('../fonts/PT_Sans/PTSans-Bold.ttf');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'PT_Sans';
+    src: url('../fonts/PT_Sans/PTSans-Italic.ttf');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'PT_Sans';
+    src: url('../fonts/PT_Sans/PTSans-Regular.ttf');
+    font-weight: 400;
+}
